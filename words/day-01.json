@@ -7,241 +7,282 @@
       "id": 1,
       "word": "apprize",
       "partOfSpeech": "v.",
-      "meaning": "通知"
+      "meaning": "通知",
+      "ipa": "/əˈpraɪz/"
     },
     {
       "id": 2,
       "word": "nut",
       "partOfSpeech": "n.",
-      "meaning": "坚果；螺母，螺帽"
+      "meaning": "坚果；螺母，螺帽",
+      "ipa": "/nʌt/"
     },
     {
       "id": 3,
       "word": "divide",
       "partOfSpeech": "v.",
-      "meaning": "分开；划分；分配；除"
+      "meaning": "分开；划分；分配；除",
+      "ipa": "/dɪˈvaɪd/"
     },
     {
       "id": 4,
       "word": "prosperity",
       "partOfSpeech": "n.",
-      "meaning": "繁荣；兴旺"
+      "meaning": "繁荣；兴旺",
+      "ipa": "/prɒˈsperəti/"
     },
     {
       "id": 5,
       "word": "career",
       "partOfSpeech": "n.",
-      "meaning": "事业；职业；生涯"
+      "meaning": "事业；职业；生涯",
+      "ipa": "/kəˈrɪə(r)/"
     },
     {
       "id": 6,
       "word": "maximum",
       "partOfSpeech": "n.",
-      "meaning": "最大量；最大限度"
+      "meaning": "最大量；最大限度",
+      "ipa": "/ˈmæksɪməm/"
     },
     {
       "id": 7,
       "word": "disperse",
       "partOfSpeech": "v.",
-      "meaning": "使散开；使分散"
+      "meaning": "使散开；使分散",
+      "ipa": "/dɪˈspɜːs/"
     },
     {
       "id": 8,
       "word": "limestone",
       "partOfSpeech": "n.",
-      "meaning": "石灰石"
+      "meaning": "石灰石",
+      "ipa": "/ˈlaɪməʊstəʊn/"
     },
     {
       "id": 9,
       "word": "site",
       "partOfSpeech": "n./v.",
-      "meaning": "位置；地点；设置"
+      "meaning": "位置；地点；设置",
+      "ipa": "/saɪt/"
     },
     {
       "id": 10,
       "word": "avenge",
       "partOfSpeech": "v.",
-      "meaning": "报复"
+      "meaning": "报复",
+      "ipa": "/əˈvendʒ/"
     },
     {
       "id": 11,
       "word": "heighten",
       "partOfSpeech": "v.",
-      "meaning": "加高；提高；增大"
+      "meaning": "加高；提高；增大",
+      "ipa": "/ˈhaɪtən/"
     },
     {
       "id": 12,
       "word": "punctual",
       "partOfSpeech": "adj.",
-      "meaning": "准时的；严守时刻"
+      "meaning": "准时的；严守时刻",
+      "ipa": "/ˈpʌŋktʃuəl/"
     },
     {
       "id": 13,
       "word": "wagon",
       "partOfSpeech": "n.",
-      "meaning": "运货马车；运货车"
+      "meaning": "运货马车；运货车",
+      "ipa": "/ˈwæɡən/"
     },
     {
       "id": 14,
       "word": "philosophy",
       "partOfSpeech": "n.",
-      "meaning": "哲学；哲理；人生观"
+      "meaning": "哲学；哲理；人生观",
+      "ipa": "/fəˈlɒsəfi/"
     },
     {
       "id": 15,
       "word": "queer",
       "partOfSpeech": "adj.",
-      "meaning": "奇怪的；不平常的；可疑的"
+      "meaning": "奇怪的；不平常的；可疑的",
+      "ipa": "/kwɪə(r)/"
     },
     {
       "id": 16,
       "word": "grief",
       "partOfSpeech": "n.",
-      "meaning": "悲伤；悲痛"
+      "meaning": "悲伤；悲痛",
+      "ipa": "/ɡriːf/"
     },
     {
       "id": 17,
       "word": "ascent",
       "partOfSpeech": "n.",
-      "meaning": "上升；攀登；上坡路"
+      "meaning": "上升；攀登；上坡路",
+      "ipa": "/əˈsent/"
     },
     {
       "id": 18,
       "word": "prejudice",
       "partOfSpeech": "n.",
-      "meaning": "偏见；成见"
+      "meaning": "偏见；成见",
+      "ipa": "/ˈpredʒədɪs/"
     },
     {
       "id": 19,
       "word": "aristocracy",
       "partOfSpeech": "n.",
-      "meaning": "贵族阶层"
+      "meaning": "贵族阶层",
+      "ipa": "/ˌærɪˈstɒkrəsi/"
     },
     {
       "id": 20,
       "word": "remnant",
       "partOfSpeech": "n.",
-      "meaning": "残余；剩余"
+      "meaning": "残余；剩余",
+      "ipa": "/ˈremnənt/"
     },
     {
       "id": 21,
       "word": "telegraph",
       "partOfSpeech": "n.",
-      "meaning": "电报机；电报"
+      "meaning": "电报机；电报",
+      "ipa": "/ˈtelɪɡrɑːf/"
     },
     {
       "id": 22,
       "word": "catching",
       "partOfSpeech": "adj.",
-      "meaning": "传染的；有魅力的"
+      "meaning": "传染的；有魅力的",
+      "ipa": "/ˈkætʃɪŋ/"
     },
     {
       "id": 23,
       "word": "town",
       "partOfSpeech": "n.",
-      "meaning": "市镇；城市商业区"
+      "meaning": "市镇；城市商业区",
+      "ipa": "/taʊn/"
     },
     {
       "id": 24,
       "word": "break",
       "partOfSpeech": "v./n.",
-      "meaning": "打破；中止；违反；休息"
+      "meaning": "打破；中止；违反；休息",
+      "ipa": "/breɪk/"
     },
     {
       "id": 25,
       "word": "unstable",
       "partOfSpeech": "adj.",
-      "meaning": "不稳固的；不稳定的"
+      "meaning": "不稳固的；不稳定的",
+      "ipa": "/ʌnˈsteɪbəl/"
     },
     {
       "id": 26,
       "word": "contemplate",
       "partOfSpeech": "v.",
-      "meaning": "仔细考虑；注视；打算"
+      "meaning": "仔细考虑；注视；打算",
+      "ipa": "/ˈkɒntəmpleɪt/"
     },
     {
       "id": 27,
       "word": "certificate",
       "partOfSpeech": "n.",
-      "meaning": "证书；证明书；执照"
+      "meaning": "证书；证明书；执照",
+      "ipa": "/səˈtɪfɪkət/"
     },
     {
       "id": 28,
       "word": "curve",
       "partOfSpeech": "n./v.",
-      "meaning": "曲线；弄弯"
+      "meaning": "曲线；弄弯",
+      "ipa": "/kɜːv/"
     },
     {
       "id": 29,
       "word": "textual",
       "partOfSpeech": "adj.",
-      "meaning": "课文的；正文的"
+      "meaning": "课文的；正文的",
+      "ipa": "/ˈtekstʃuəl/"
     },
     {
       "id": 30,
       "word": "pan",
       "partOfSpeech": "n.",
-      "meaning": "平底锅；盘子；面板"
+      "meaning": "平底锅；盘子；面板",
+      "ipa": "/pæn/"
     },
     {
       "id": 31,
       "word": "pilgrimage",
       "partOfSpeech": "n.",
-      "meaning": "朝圣"
+      "meaning": "朝圣",
+      "ipa": "/ˈpɪlɡrɪmɪdʒ/"
     },
     {
       "id": 32,
       "word": "waterfront",
       "partOfSpeech": "n.",
-      "meaning": "水边；滩"
+      "meaning": "水边；滩",
+      "ipa": "/ˈwɔːtəfrʌnt/"
     },
     {
       "id": 33,
       "word": "channel",
       "partOfSpeech": "n.",
-      "meaning": "海峡；水道；信道；途径"
+      "meaning": "海峡；水道；信道；途径",
+      "ipa": "/ˈtʃænəl/"
     },
     {
       "id": 34,
       "word": "irrespective",
       "partOfSpeech": "adj.",
-      "meaning": "不考虑的；不顾的"
+      "meaning": "不考虑的；不顾的",
+      "ipa": "/ˌɪrɪˈspektɪv/"
     },
     {
       "id": 35,
       "word": "bamboo",
       "partOfSpeech": "n.",
-      "meaning": "竹"
+      "meaning": "竹",
+      "ipa": "/ˌbæmˈbuː/"
     },
     {
       "id": 36,
       "word": "prosperous",
       "partOfSpeech": "adj.",
-      "meaning": "繁荣的；兴旺的；茂盛的；顺利的"
+      "meaning": "繁荣的；兴旺的；茂盛的；顺利的",
+      "ipa": "/ˈprɒspərəs/"
     },
     {
       "id": 37,
       "word": "ago",
       "partOfSpeech": "adv.",
-      "meaning": "以前；……前"
+      "meaning": "以前；……前",
+      "ipa": "/əˈɡəʊ/"
     },
     {
       "id": 38,
       "word": "outbreak",
       "partOfSpeech": "n.",
-      "meaning": "爆发"
+      "meaning": "爆发",
+      "ipa": "/ˈaʊtbreɪk/"
     },
     {
       "id": 39,
       "word": "slipper",
       "partOfSpeech": "n.",
-      "meaning": "便鞋；拖鞋"
+      "meaning": "便鞋；拖鞋",
+      "ipa": "/ˈslɪpə(r)/"
     },
     {
       "id": 40,
       "word": "helpful",
       "partOfSpeech": "adj.",
-      "meaning": "有帮助的；有益的；有用的"
+      "meaning": "有帮助的；有益的；有用的",
+      "ipa": "/ˈhelpfəl/"
     }
-  ]
+  ],
+  "pronunciation": "IPA; UK English; model-added reference pronunciations"
 }
